@@ -1,6 +1,6 @@
 ## Using the template
 
-You can easily create a new repository from this template by using these settings:
+You can easily create a new repository from this template by clicking the green button **Use this template** and selecting **Create a new repository**. A new page will appear.
 
 ![Create repo from template](https://raw.githubusercontent.com/biodiversitydata/quarto-template/main/images/wiki/repo-from-template.png)
 
