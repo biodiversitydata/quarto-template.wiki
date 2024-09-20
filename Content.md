@@ -2,7 +2,7 @@
 
 - :page_facing_up: [index.qmd](https://github.com/biodiversitydata/quarto-template/blob/main/index.qmd): the content of the Quarto presentation (including configuration options).
 - :file_folder: [sections/](https://github.com/biodiversitydata/quarto-template/tree/main/sections): (optional) the folder used to store content sections (`.qmd` files) of the Quarto presentation. These `.qmd` files must be linked in the [index.qmd](https://github.com/biodiversitydata/quarto-template/blob/main/index.qmd).
-- :file_folder: [images/](https://github.com/biodiversitydata/quarto-template/tree/main/images): the folder used to store images for Quarto presentation (also used for README images).
+- :file_folder: [images/](https://github.com/biodiversitydata/quarto-template/tree/main/images): the folder used to store images for Quarto presentation (also used for README and Wiki images).
 - :file_folder: [styles/](https://github.com/biodiversitydata/quarto-template/tree/main/styles): the folder used to store `.css` and `.scss` files defining the theme of the presentation.
 - :file_folder: [_extensions/](https://github.com/biodiversitydata/quarto-template/tree/main/_extensions): the Quarto extensions used in the presentation (e.g. [Fontawesome Quarto extension](https://github.com/quarto-ext/fontawesome)).
 
