@@ -24,6 +24,7 @@ To make the slides [available online](https://biodiversitydata.github.io/quarto-
 
 ![Set up GitHub Pages](https://raw.githubusercontent.com/biodiversitydata/quarto-template/main/images/wiki/deploy-slides.png)
 
+- Select **Select from a branch**
 - Select the branch **gh-pages**
 - Select the folder **/ (root)**
 - Click on **Save**
