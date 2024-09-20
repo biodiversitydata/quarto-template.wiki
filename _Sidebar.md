@@ -1,6 +1,7 @@
-:house: [[Home]]<br/>
+:house: [[Home]]
 
 :wrench: [[Installation]]
+
 - [[Installation#using-the-template]]
 - [[Installation#setting-up-gh-pages]]
 
