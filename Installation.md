@@ -26,4 +26,4 @@ To make the slides [available online](https://biodiversitydata.github.io/quarto-
 
 <br/>
 
-After a few minutes, your presentation will be available at: `https://__gh-account__.github.io/__repo-name__`, where `__gh-account__` is your GitHub account (or GitHub organization) and `__repo-name__` your repository name.
+After a few minutes, your presentation will be available at: `https://__ghaccount__.github.io/__reponame__`, where `__ghaccount__` is your GitHub account (or GitHub organization) and `__reponame__` your repository name.
