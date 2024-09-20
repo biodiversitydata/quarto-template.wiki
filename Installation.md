@@ -24,6 +24,10 @@ To make the slides [available online](https://biodiversitydata.github.io/quarto-
 
 ![Set up GitHub Pages](https://raw.githubusercontent.com/biodiversitydata/quarto-template/main/images/wiki/deploy-slides.png)
 
+- Select the branch **gh-pages**
+- Select the folder **/ (root)**
+- Click on **Save**
+
 <br/>
 
 After a few minutes, your presentation will be available at: `https://__ghaccount__.github.io/__reponame__`, where `__ghaccount__` is your GitHub account (or GitHub organization) and `__reponame__` your repository name.
