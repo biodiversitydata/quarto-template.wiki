@@ -14,6 +14,6 @@
 
 ...
 
-## Updating slides online
+## Updating online slides
 
 ...
