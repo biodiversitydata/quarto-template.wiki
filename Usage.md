@@ -7,7 +7,7 @@ If you want to render the slides locally, you need to install the following tool
 
 ## Repository metadata
 
-Some information must be adpated to your new repository.
+Some information must be adpated to fit your repository.
 
 **Repository name and URL**
 
