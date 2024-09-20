@@ -18,11 +18,14 @@ You have to change the repository name and URL in:
 
 **Repository description**
 
-Change the content of the `README.md` to describe your repository.
+Change the content of the `README.md` to better describe your repository.
 
-**Author**
+**Title slide**
 
-Change author information in the file `sections/title-slide.qmd`.
+Change the content (title, author and images) of the title slide in `sections/title-slide.qmd`. To change images, add new images in the `images/` folder. Two images are used:
+
+- the `logo-brand.png` is used in the slide footer
+- the `logo-title-slide.png` is used in the title slide
 
 **License**
 
