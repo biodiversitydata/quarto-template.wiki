@@ -12,7 +12,9 @@ You can easily create a new repository from this template by clicking the green 
 - Make your repository **Public**
 - Click on **Create repository**
 
-Your new repository contains the exact same directory structure, branches, and files as in the `quarto-template` repository. You can now work as usual and [**clone**](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your new repository.
+<br/>
+
+:tada: Your new repository contains the exact same directory structure, branches, and files as in the `quarto-template` repository. You can now work as usual and [**clone**](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your new repository.
 
 <br/>
 
