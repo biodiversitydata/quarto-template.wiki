@@ -1,3 +1,3 @@
 :house: **[[Home]]**<br/>
-[[Installation]]<br/>
-[[Content]]<br/>
+:wrench: **[[Installation]]**<br/>
+:file_folder: **[[Content]]**<br/>
