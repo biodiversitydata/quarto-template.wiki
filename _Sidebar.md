@@ -6,3 +6,8 @@
   - [Quarto files](https://github.com/biodiversitydata/quarto-template/wiki/Content#quarto-files)
   - [Additional files](https://github.com/biodiversitydata/quarto-template/wiki/Content#additional-files)
 - :computer: [Usage](https://github.com/biodiversitydata/quarto-template/wiki/Usage)
+  - [Prerequisites](https://github.com/biodiversitydata/quarto-template/wiki/Usage#prerequisites)
+  - [Repository metadata](https://github.com/biodiversitydata/quarto-template/wiki/Usage#repository-metadata)
+  - [Editing slide content](https://github.com/biodiversitydata/quarto-template/wiki/Usage#editing-slide-content)
+  - [Rendering slides locally](https://github.com/biodiversitydata/quarto-template/wiki/Usage#rendering-slides-locally)
+  - [Updating online slides](https://github.com/biodiversitydata/quarto-template/wiki/Usage#updating-online-slides)
