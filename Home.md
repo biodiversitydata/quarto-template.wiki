@@ -5,9 +5,8 @@ This is a [Template Repository](https://docs.github.com/en/repositories/creating
 
 :sparkles: **Features**
 
-- Basics of Quarto (title slide, two column slides, code block, images and tables insertion)
+- Basics of Quarto presentation (title slide, two column slides, code block, images and tables)
 - Custom CSS style
 - Emoji and Fontawesome support
-- README and LICENSE files
-- GitHub Action to render slides
-- GitHub Pages to host website (slides)
+- Complete repository structure
+- GitHub Action to automatically render `.qmd` files
