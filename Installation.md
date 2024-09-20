@@ -1,0 +1,4 @@
+You can easily create a new repository from this template by using these settings:
+
+![Create repo from template](https://raw.githubusercontent.com/biodiversitydata/quarto-template/main/images/wiki/repo-from-template.png)
+
