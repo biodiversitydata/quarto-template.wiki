@@ -1,5 +1,5 @@
-<div style="font-size: 2em; font-weight: bold;">
-:house: [[Home]]**<br/>
+:house: [[Home]]<br/>
 :wrench: [[Installation]]<br/>
+- [[Installation#using-the-template]]
+- [[Installation#setting-up-gh-pages]]
 :file_folder: [[Content]]<br/>
-</div>
