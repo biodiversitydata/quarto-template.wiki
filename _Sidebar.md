@@ -1,3 +1,3 @@
-- [[Home]]
+- :house: [[Home]]
 - [[Installation]]
 - [[Content]]
