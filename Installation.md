@@ -8,4 +8,4 @@ You can easily create a new repository from this template by using these setting
 
 You can now work as usual and [**clone**](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your new repository.
 
-> :warning: If the **Repository template** dropdown menu is empty (you are not member of the biodiversitydata organization), you have to fork the [`quarto-template`](https://github.com/biodiversitydata/quarto-template/fork) repository before creating a new repository.
+> :warning: If the **Repository template** dropdown menu is empty (you are not member of the [biodiversitydata](https://github.com/biodiversitydata) organization), you have to [fork the `quarto-template`](https://github.com/biodiversitydata/quarto-template/fork) repository before creating a new repository.
