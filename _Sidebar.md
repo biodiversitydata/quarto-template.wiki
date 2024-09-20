@@ -1,5 +1,7 @@
 :house: [[Home]]<br/>
-:wrench: [[Installation]]<br/>
+
+:wrench: [[Installation]]
 - [[Installation#using-the-template]]
 - [[Installation#setting-up-gh-pages]]
+
 :file_folder: [[Content]]<br/>
