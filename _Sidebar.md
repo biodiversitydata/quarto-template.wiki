@@ -3,3 +3,4 @@
   - [Using the template](https://github.com/biodiversitydata/quarto-template/wiki/Installation#using-the-template)
   - [Setting up GH Pages](https://github.com/biodiversitydata/quarto-template/wiki/Installation#setting-up-gh-pages)
 - :file_folder: [Content](https://github.com/biodiversitydata/quarto-template/wiki/Content)
+- :computer: [Usage](https://github.com/biodiversitydata/quarto-template/wiki/Usage)
