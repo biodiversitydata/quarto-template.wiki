@@ -37,11 +37,11 @@ If you want to use a different license (default is CC BY 4.0), you have to chang
 
 ## Editing slide content
 
-...
+The Quarto template splits the presentation (`index.qmd`) into sections (`.qmd` files stored in `sections/`)
 
 ## Rendering slides locally
 
-To locally render the slides, open the `index.qmd` in RStudio and click on the button **Render**. This will create an `index.html` containing your presentation. Open the `index.html` in a your favorite web browser.
+To locally render the slides, open the `index.qmd` in RStudio and click on the button **Render**. This will create an `index.html` containing your presentation. Open the `index.html` in your favorite web browser to see the results.
 
 ## Updating online slides
 
