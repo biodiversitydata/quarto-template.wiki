@@ -4,7 +4,7 @@
   - [Setting up GH Pages](https://github.com/biodiversitydata/quarto-template/wiki/Installation#setting-up-gh-pages)
 - :file_folder: [Content](https://github.com/biodiversitydata/quarto-template/wiki/Content)
   - [Quarto files](https://github.com/biodiversitydata/quarto-template/wiki/Content#quarto-files)
-  - [Additional files](https://github.com/biodiversitydata/quarto-template/wiki/Content#additional-files)
+  - [Repository files](https://github.com/biodiversitydata/quarto-template/wiki/Content#repository-files)
 - :computer: [Usage](https://github.com/biodiversitydata/quarto-template/wiki/Usage)
   - [Prerequisites](https://github.com/biodiversitydata/quarto-template/wiki/Usage#prerequisites)
   - [Repository metadata](https://github.com/biodiversitydata/quarto-template/wiki/Usage#repository-metadata)
