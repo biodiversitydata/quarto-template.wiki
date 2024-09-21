@@ -45,6 +45,9 @@ If you want to use a different license (default is [CC BY 4.0](https://chooseali
 - the content of the `LICENSE.md` file
 - the license badge in the `README.md`
 
+**Wiki**
+
+When you use this template, the Wiki is also copied in your new repository. You may want to disable this Wiki. Go in the **Settings** of your repository and uncheck the Wiki option.
 
 ## Editing slide content
 
