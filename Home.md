@@ -5,6 +5,8 @@ This is a [Template Repository](https://docs.github.com/en/repositories/creating
 
 ![Create repo from template](https://raw.githubusercontent.com/biodiversitydata/quarto-template/main/images/wiki/title-slide-screenshot.png)
 
+<br />
+
 :sparkles: **Features**
 
 - Basics of Quarto presentation (title slide, two column slides, code block, images and tables)
